@@ -1,4 +1,4 @@
-# 
+# 即时 DisplayFusion 脚本 Mac OS版 | 官方 DisplayFusion 脚本 PC Windows版。集成 游戏模式 和 事件追踪，跨平台性能最大化。
 
 
 
